@@ -1,0 +1,100 @@
+{
+  "pages": [
+    {
+      "source": "daftar.html",
+      "title": "Clinical Log | Daftar",
+      "url": "/daftar/",
+      "css": [
+        "/assets/css/bootstrap.min.css",
+        "/assets/css/bootstrap-icons.css",
+        "/assets/css/login-signin.css"
+      ]
+    },
+    {
+      "source": "detail-panduan.html",
+      "title": "Clinical Log | Detail Panduan",
+      "url": "/detail-panduan/",
+      "css": [
+        "/assets/css/bootstrap.min.css",
+        "/assets/css/bootstrap-icons.css",
+        "/assets/css/style.css",
+        "/assets/css/panduan.css"
+      ]
+    },
+    {
+      "source": "fitur.html",
+      "title": "Clinical Log | Fitur",
+      "url": "/fitur/",
+      "css": [
+        "/assets/css/bootstrap.min.css",
+        "/assets/css/bootstrap-icons.css",
+        "/assets/css/style.css",
+        "/assets/css/fitur.css"
+      ]
+    },
+    {
+      "source": "index.html",
+      "title": "Clinical Log | Beranda",
+      "url": "/",
+      "css": [
+        "/assets/css/bootstrap.min.css",
+        "/assets/css/bootstrap-icons.css",
+        "/assets/css/style.css"
+      ]
+    },
+    {
+      "source": "kebijakan-privasi.html",
+      "title": "Clinical Log | Kebijakan Privasi",
+      "url": "/kebijakan-privasi/",
+      "css": [
+        "/assets/css/bootstrap.min.css",
+        "/assets/css/bootstrap-icons.css",
+        "/assets/css/style.css",
+        "/assets/css/kebijakan-privasi.css"
+      ]
+    },
+    {
+      "source": "kontak-kami.html",
+      "title": "Clinical Log | Kontak Kami",
+      "url": "/kontak-kami/",
+      "css": [
+        "/assets/css/bootstrap.min.css",
+        "/assets/css/bootstrap-icons.css",
+        "/assets/css/style.css",
+        "/assets/css/kontak-kami.css"
+      ]
+    },
+    {
+      "source": "login.html",
+      "title": "Clinical Log | Masuk",
+      "url": "/login/",
+      "css": [
+        "/assets/css/bootstrap.min.css",
+        "/assets/css/bootstrap-icons.css",
+        "/assets/css/login-signin.css"
+      ]
+    },
+    {
+      "source": "panduan.html",
+      "title": "Clinical Log | Panduan",
+      "url": "/panduan/",
+      "css": [
+        "/assets/css/bootstrap.min.css",
+        "/assets/css/bootstrap-icons.css",
+        "/assets/css/style.css",
+        "/assets/css/panduan.css"
+      ]
+    },
+    {
+      "source": "syarat-ketentuan.html",
+      "title": "Clinical Log | Syarat & Ketentuan",
+      "url": "/syarat-ketentuan/",
+      "css": [
+        "/assets/css/bootstrap.min.css",
+        "/assets/css/bootstrap-icons.css",
+        "/assets/css/style.css",
+        "/assets/css/syarat-ketentuan.css"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+baseURL = "/"
+languageCode = "id-id"
+title = "Clinical Log"
+
+[params]
+  description = "Website Clinical Log"
+  author = "Larisha Digital"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true

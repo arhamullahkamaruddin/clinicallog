@@ -1,0 +1,78 @@
+.benefit-background {
+    background-color: #FFFFFF;
+}
+
+.stats-section {
+    padding: 80px 0;
+    background-color: #F4F7FF;
+}
+
+.stats-header {
+    text-align: center;
+    color: #2769FE;
+    margin-bottom: 10px;
+    font-size: 34px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.stats-subtitle {
+    font-size: 18px;
+    font-weight: 600;
+    color: #000000;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.stats-card {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    padding: 26px 24px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.stats-icon {
+    font-size: 36px;
+    color: #2769FE;
+}
+
+.stats-divider {
+    width: 4px;
+    height: 40px;
+    background-color: #2769FE;
+}
+
+.stats-number {
+    text-align: left;
+    font-size: 30px;
+    margin: 0;
+    color: #000000;
+}
+
+.stats-text {
+    font-size: 16px;
+    margin: 0;
+    color: #000000;
+}
+
+.cta-section {
+    background-color: #FFFFFF;
+}
+
+@media (max-width: 768px) {
+    .stats-header {
+        font-size: 22px;
+    }
+
+    .stats-card {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .stats-divider {
+        display: none;
+    }
+}
